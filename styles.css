@@ -1,0 +1,51 @@
+* {
+  margin: 0px;
+  padding: 0px;
+}
+body {
+  padding-top: 50px;
+  padding-bottom: 50px;
+  margin-top: 0px;
+  margin-bottom: 0px;
+  margin-left: auto;
+  margin-right: auto;
+  width: 100vw;
+  min-height: calc(100vh - 100px);
+  text-align: center;
+  font-size: 1.25em;
+}
+
+.title {
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+
+.event-description {
+  margin-bottom: 10px;
+}
+
+hr {
+  width: 80%;
+  margin: 2% auto 2% auto;
+}
+
+section {
+  width: 40%;
+  display: inline-block;  
+}
+
+.event-feature-title {
+
+}
+
+.event-feature-details {
+  margin: 16px;
+  padding-left: 20%;
+  width: 90%;
+  list-style-type: disc;
+  text-align: left;
+}
+
+.event-feature-details li{
+  margin: 16px; 
+}
